@@ -23,5 +23,6 @@ ex) 다음 양식으로!
 - The Blackout - tt1489946 (3.4)
 - Prianh 3DD - tt1714203 (3.7)
 - The mist - tt5639976 (5.4)
-- a A Quiet Place - tt6644200 (7.5)
+- A Quiet Place - tt6644200 (7.5)
+- Monsters, Inc - tt0198781 (8.1)
 
