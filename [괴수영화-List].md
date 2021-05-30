@@ -48,3 +48,4 @@ ex) 다음 양식으로!
 - Beetlejuice 2 - tt4209952 (5.7)
 - Digimon X-Evolution - tt1415872 (6.4)
 - Conjuring the Devil - tt7904362 (1.7)
+- The Amazing Bulk - tt1788453 (1.7)
