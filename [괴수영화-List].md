@@ -31,3 +31,4 @@ ex) 다음 양식으로!
 - Tremors - tt0100814 (7.1)
 - Primal Rage: The Legend of Konga - tt5688868 (4.9)
 - Monstrum - tt4374286 (6.1)
+- Night of the Lepus - tt0069005 (4.1)
