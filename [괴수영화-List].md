@@ -43,3 +43,5 @@ ex) 다음 양식으로!
 - Hellraiser - tt0093177 (7.0)
 - The Evil Dead - tt0083907 (7.5)
 - Pokémon Detective Pikachu - tt5884052 (6.6)
+- Sonic the Hedgehog - tt3794354 (6.5)
+- The mask - tt7504864 (5.1)
