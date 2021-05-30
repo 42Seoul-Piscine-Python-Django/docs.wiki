@@ -29,3 +29,4 @@ ex) 다음 양식으로!
 - Colossal - tt4680182 (6.2)
 - Rampage - tt2231461 (6.1)
 - Tremors - tt0100814 (7.1)
+- Primal Rage: The Legend of Konga - tt5688868 (4.9)
