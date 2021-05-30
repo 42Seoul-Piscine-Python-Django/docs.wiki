@@ -2,10 +2,16 @@
 > 
 > <img height="480" alt="Screen Shot 2021-05-30 at 12 18 36 PM" src="https://user-images.githubusercontent.com/48559454/120090944-69620a80-c141-11eb-9463-73ff255d8706.png">
 
-
 ex) 다음 양식으로! 
-- 괴물 - 봉준호 감독님 - tt0468492
-- 고질라vs콩 - tt5034838
-- 에이리언 - tt0078748
-- 그렘린 - tt0087363
+- 괴물 - 봉준호 감독님 - tt0468492 (7.1)
+- Godzilla vs. Kong - tt5034838 (6.5)
+- alien - tt0078748 (8.4)
+- gremlins - tt0087363 (7.3)
+- jaws - tt0073195 (8.0)
+- megalodon - tt8235660 (2.9)
+- anaconda - tt0118615 (4.8)
+- troll2 - tt0105643 (2.9)
+- sandsharks - tt1844770 (2.6)
+- preddy vs jason -  tt0329101 (5.7)
+- D-war - tt0372873 (3.5)
 - 7 gwanggu(칠광구) - tt1934381 4.7
