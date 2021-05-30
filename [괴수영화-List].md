@@ -27,3 +27,4 @@ ex) 다음 양식으로!
 - Monsters, Inc - tt0198781 (8.1)
 - The Fly - tt0091064 (7.6)
 - Colossal - tt4680182 (6.2)
+- Rampage - tt2231461 (6.1)
