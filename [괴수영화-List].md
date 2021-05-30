@@ -38,3 +38,6 @@ ex) 다음 양식으로!
 - it - tt1396484 (7.3)
 - The Valley of Gwangi - tt0065163 (6.3)
 - The Toxic Avenger - tt0090190 (6.2)
+- Swamp Thing - tt0084745 (5.4)
+- Pan's Labyrinth - tt0457430 (8.2)
+- Hellraiser - tt0093177 (7.0)
