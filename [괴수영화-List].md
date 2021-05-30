@@ -22,3 +22,5 @@ ex) 다음 양식으로!
 - House of the Dead tt0317676 (2.1)
 - The Blackout tt1489946 (3.4)
 - Prianh 3DD tt1714203 (3.7)
+- The mist tt5639976 (5.4)
+- a A Quiet Place (7.5)
