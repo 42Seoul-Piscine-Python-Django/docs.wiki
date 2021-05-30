@@ -45,3 +45,4 @@ ex) 다음 양식으로!
 - Pokémon Detective Pikachu - tt5884052 (6.6)
 - Sonic the Hedgehog - tt3794354 (6.5)
 - The mask - tt7504864 (5.1)
+- Beetlejuice 2 - tt4209952 (5.7)
