@@ -41,3 +41,4 @@ ex) 다음 양식으로!
 - Swamp Thing - tt0084745 (5.4)
 - Pan's Labyrinth - tt0457430 (8.2)
 - Hellraiser - tt0093177 (7.0)
+- The Evil Dead - tt0083907 (7.5)
