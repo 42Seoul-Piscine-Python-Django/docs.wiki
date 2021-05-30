@@ -20,3 +20,4 @@ ex) 다음 양식으로!
 - critters attack - tt10240612 (3.7)
 - Dungeons & Dragons: Wrath of the Dragon God - tt0406728 (4.7)
 - House of the Dead tt0317676 (2.1)
+- The Blackout tt1489946 (3.4)
