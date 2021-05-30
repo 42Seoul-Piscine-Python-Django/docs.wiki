@@ -33,3 +33,8 @@ ex) 다음 양식으로!
 - Monstrum - tt4374286 (6.1)
 - Night of the Lepus - tt0069005 (4.1)
 - Nightbreed - tt0100260 (6.5)
+- Legend - tt0089469 (6.4)
+- Invasion of the Triffids  - tt0055894 (6.1)
+- it - tt1396484 (7.3)
+- The Valley of Gwangi - tt0065163 (6.3)
+- The Toxic Avenger - tt0090190 (6.2)
