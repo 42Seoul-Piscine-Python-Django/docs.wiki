@@ -14,4 +14,4 @@ ex) 다음 양식으로!
 - sandsharks - tt1844770 (2.6)
 - preddy vs jason -  tt0329101 (5.7)
 - D-war - tt0372873 (3.5)
-- 7 gwanggu(칠광구) - tt1934381 4.7
+- 7 gwanggu(칠광구) - tt1934381 (4.7)
