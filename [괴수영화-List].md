@@ -26,3 +26,4 @@ ex) 다음 양식으로!
 - A Quiet Place - tt6644200 (7.5)
 - Monsters, Inc - tt0198781 (8.1)
 - The Fly - tt0091064 (7.6)
+- Colossal - tt4680182 (6.2)
